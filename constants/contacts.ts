@@ -10,6 +10,12 @@ export const contacts_data = {
     }
 };
 
-export const contact_number = "+ 1 ( 647 ) 667 9262";
+export const contact_number = "+ 1 ( 647 ) 779 0836";
 
-export const whatsapp_number = "https://wa.link/1iyknp";
+export const contact_number_e164 = "+16477790836";
+
+export const whatsapp_phone = "16477790836";
+
+export const whatsapp_number = `https://wa.me/${whatsapp_phone}?text=${encodeURIComponent(
+    "Hola Geomatic D' Peña, estoy interesado en sus servicios de agrimensura y topografía."
+)}`;

@@ -7,6 +7,7 @@ import Footer from "@/components/layout/Footer/Footer";
 import FloatingButton from "@/components/share/FloatingButton/FloatingButton";
 import Script from "next/script";
 import { totalReviewsCount, averageRatingString } from "@/constants/reviews";
+import { contact_number_e164 } from "@/constants/contacts";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -162,7 +163,7 @@ const jsonLd = {
   "image": "https://geomaticdpena.com/hero.jpg",
   "@id": "https://geomaticdpena.com/#organization",
   "url": "https://geomaticdpena.com",
-  "telephone": "+18493737502",
+  "telephone": contact_number_e164,
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",

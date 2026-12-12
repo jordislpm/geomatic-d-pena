@@ -3,6 +3,7 @@
 import React, { useState, ChangeEvent, FormEvent } from 'react';
 import styles from "./ContactForm.module.css";
 import { FormDataProps } from '@/types';
+import { whatsapp_phone } from '@/constants/contacts';
 import Image from 'next/image';
 
 function ContactForm() {
@@ -28,7 +29,7 @@ function ContactForm() {
 
     const { name, message, email } = formData;
     const text = `Hola Geomatic D' Peña, mi nombre es ${name.trim()}.\n\nCorreo: ${email.trim()}\nMensaje: "${message.trim()}"\n\nEstoy interesado en sus servicios de agrimensura y topografía.`;
-    const dynamicLink = `https://api.whatsapp.com/send?phone=16476679262&text=${encodeURIComponent(text)}`;
+    const dynamicLink = `https://api.whatsapp.com/send?phone=${whatsapp_phone}&text=${encodeURIComponent(text)}`;
 
     if (typeof window !== 'undefined') {
       window.open(dynamicLink, '_blank', 'noopener,noreferrer');
